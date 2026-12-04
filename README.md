@@ -5,9 +5,9 @@
 ---
 
 ## 🚀 About Me  
-- 🎓 Currently pursuing **Master of Computer Applications (MCA)**  
+- 🎓 MCA graduate with a strong interest in web development. Possess knowledge of HTML, CSS, JavaScript, Bootstrap, Tailwind and Basic React , along with computer fundamentals and MS Office skills
 - 💡 Interested in **Full Stack Development & Emerging Technologies**  
-- 🛠 Skilled in **Java, Python, Web Development, and Frameworks**  
+- 🛠 Skilled in ** Web Development and Frameworks**  
 - 🌍 Love building impactful projects & learning continuously  
 
 ---
@@ -15,19 +15,18 @@
 ## 🛠 Tech Stack  
 
 ### 💻 Languages  
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)  
-![Python](https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-### 🌐 Frontend  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white)  
-![Angular](https://img.shields.io/badge/Angular-DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)  
+### 🌐 Frameworks & Libraries 
+![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### ⚙️ Backend  
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)  
-![J2EE](https://img.shields.io/badge/J2EE-007396.svg?style=for-the-badge&logo=java&logoColor=white)  
-![REST API](https://img.shields.io/badge/REST-02569B.svg?style=for-the-badge&logo=postman&logoColor=white)  
+### ⚙️Database 
+![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
