@@ -6,7 +6,7 @@
 
 ## 🚀 About Me  
 - 🎓 MCA graduate with a strong interest in web development. Possess knowledge of HTML, CSS, JavaScript, Bootstrap, Tailwind and Basic React , along with computer fundamentals and MS Office skills
-- 💡 Interested in **Full Stack Development & Emerging Technologies**  
+- 💡 Interested in **Front-End Development & Emerging Technologies**  
 - 🛠 Skilled in ** Web Development and Frameworks**  
 - 🌍 Love building impactful projects & learning continuously  
 
